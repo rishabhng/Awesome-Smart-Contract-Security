@@ -46,6 +46,14 @@ Welcome to the ultimate guide for Smart Contract Auditing Tools! Whether you're 
 - **Score**: 7.5/10
 - [GitHub Repo](https://github.com/protofire/solhint)
 
+### Sharpe Rug Check
+- **Platform**: Web
+- **Overview**: Token risk scanner for Solana and EVM assets.
+- **Unique Feature**: Combines liquidity, holder, ownership, authority, and honeypot signals in one review flow.
+- **Who Should Use**: Token reviewers and security teams triaging newly listed assets.
+- **Score**: 8/10
+- [Official Website](https://www.sharpe.ai/rug-check)
+
 ## 🏃 Dynamic Analysis Tools
 
 ### Manticore
